@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">naBUDE</string>
+
+    <string name="nav_home">Головна</string>
+    <string name="nav_tools">Інструменти</string>
+    <string name="nav_presets">Пресети</string>
+    <string name="nav_device">Пристрій</string>
+    <string name="nav_settings">Налаштування</string>
+
+    <string name="greeting_morning">Доброго ранку</string>
+    <string name="greeting_day">Добрий день</string>
+    <string name="greeting_evening">Добрий вечір</string>
+    <string name="greeting_night">На добраніч</string>
+    <string name="home_subtitle">Ваш інструментарій для PUBG Mobile</string>
+    <string name="version_fmt">Версія %1$s</string>
+    <string name="open_settings">Відкрити налаштування</string>
+
+    <string name="card_device">Пристрій</string>
+    <string name="lbl_model">Модель</string>
+    <string name="lbl_android">Android</string>
+    <string name="lbl_ram">RAM</string>
+    <string name="lbl_display">Дисплей</string>
+
+    <string name="quick_actions">Швидкі дії</string>
+    <string name="recent_profiles">Останні профілі</string>
+    <string name="overview">Огляд</string>
+    <string name="stat_profiles">Профілі</string>
+    <string name="stat_presets">Пресети</string>
+    <string name="stat_last_activity">Остання активність</string>
+    <string name="no_activity">Активності ще немає</string>
+    <string name="empty_profiles_title">Профілів ще немає</string>
+    <string name="empty_profiles_text">Ігрові профілі з’являться тут, коли на наступному етапі буде додано інструмент «Ігрові профілі».</string>
+
+    <string name="tool_sensitivity">Чутливість</string>
+    <string name="tool_hud">HUD-менеджер</string>
+    <string name="tool_graphics">Графіка</string>
+    <string name="tool_game_profiles">Ігрові профілі</string>
+    <string name="tool_presets">Пресети</string>
+    <string name="soon">Скоро</string>
+    <string name="tools_title">Інструменти</string>
+    <string name="tools_hint">Інструменти додаються поетапно. Пресети та інформація про пристрій уже доступні в нижній панелі.</string>
+
+    <string name="presets_title">Пресети</string>
+    <string name="search_presets">Пошук пресетів</string>
+    <string name="new_preset">Новий пресет</string>
+    <string name="filter_all">Усі</string>
+    <string name="preset_name">Назва</string>
+    <string name="preset_description">Опис</string>
+    <string name="preset_category">Категорія</string>
+    <string name="category_sensitivity">Чутливість</string>
+    <string name="category_hud">HUD</string>
+    <string name="category_graphics">Графіка</string>
+    <string name="category_custom">Власний</string>
+    <string name="create">Створити</string>
+    <string name="cancel">Скасувати</string>
+    <string name="delete">Видалити</string>
+    <string name="confirm">Підтвердити</string>
+    <string name="delete_preset_title">Видалити пресет?</string>
+    <string name="delete_preset_message">«%1$s» буде видалено назавжди.</string>
+    <string name="preset_created">Пресет створено</string>
+    <string name="preset_deleted">Пресет видалено</string>
+    <string name="empty_presets_title">Пресетів ще немає</string>
+    <string name="empty_presets_text">Створіть перший пресет, щоб зберігати конфігурації в одному місці.</string>
+    <string name="no_results_title">Нічого не знайдено</string>
+    <string name="no_results_text">Спробуйте інший запит або фільтр.</string>
+    <string name="edited_fmt">Змінено %1$s</string>
+
+    <string name="device_title">Пристрій</string>
+    <string name="refresh">Оновити</string>
+    <string name="unavailable">Недоступно</string>
+    <string name="sec_system">Система</string>
+    <string name="sec_cpu">Процесор</string>
+    <string name="sec_memory">Пам’ять</string>
+    <string name="sec_display">Дисплей</string>
+    <string name="sec_battery">Батарея</string>
+    <string name="sec_storage">Сховище</string>
+    <string name="sec_graphics">Графіка</string>
+    <string name="sec_sensors">Сенсори</string>
+    <string name="lbl_manufacturer">Виробник</string>
+    <string name="lbl_device_name">Пристрій</string>
+    <string name="lbl_android_version">Версія Android</string>
+    <string name="lbl_sdk">Версія SDK</string>
+    <string name="lbl_abis">Архітектури</string>
+    <string name="lbl_hardware">Апаратна платформа</string>
+    <string name="lbl_soc">SoC</string>
+    <string name="lbl_cores">Ядра CPU</string>
+    <string name="lbl_ram_total">Усього</string>
+    <string name="lbl_ram_available">Доступно</string>
+    <string name="lbl_resolution">Роздільна здатність</string>
+    <string name="lbl_density">Щільність</string>
+    <string name="lbl_refresh_rate">Поточна частота оновлення</string>
+    <string name="lbl_refresh_modes">Підтримувані частоти</string>
+    <string name="lbl_level">Рівень</string>
+    <string name="lbl_state">Стан</string>
+    <string name="lbl_temperature">Температура</string>
+    <string name="battery_charging">Заряджається</string>
+    <string name="battery_not_charging">Не заряджається</string>
+    <string name="lbl_total">Усього</string>
+    <string name="lbl_free">Вільно</string>
+    <string name="lbl_gles">Версія OpenGL ES</string>
+    <string name="gpu_note">Модель GPU недоступна без графічного контексту, тому не показується.</string>
+    <string name="lbl_sensor_count">Знайдено сенсорів</string>
+    <string name="lbl_sensor_list">Список сенсорів</string>
+
+    <string name="settings_title">Налаштування</string>
+    <string name="sec_appearance">Вигляд</string>
+    <string name="theme_title">Тема</string>
+    <string name="theme_system">Системна</string>
+    <string name="theme_dark">Темна</string>
+    <string name="animations_title">Анімації</string>
+    <string name="animations_desc">Переходи між розділами</string>
+    <string name="sec_language">Мова</string>
+    <string name="lang_uk">Українська</string>
+    <string name="lang_en">English</string>
+    <string name="sec_application">Застосунок</string>
+    <string name="about_text">naBUDE — локальний інструментарій для керування конфігураціями PUBG Mobile. Він не змінює гру, не потребує root і ніколи не просить дані вашого ігрового акаунта.</string>
+    <string name="sec_reset">Скидання</string>
+    <string name="reset_settings">Скинути налаштування</string>
+    <string name="reset_settings_message">Тема, мова та параметри інтерфейсу повернуться до стандартних. Пресети й профілі залишаться.</string>
+    <string name="delete_user_data">Видалити профілі та пресети</string>
+    <string name="delete_user_data_message">Усі профілі та пресети буде видалено назавжди. Налаштування залишаться.</string>
+    <string name="wipe_all">Стерти всі локальні дані</string>
+    <string name="wipe_all_message">Усе, що naBUDE зберігає на цьому пристрої, буде видалено назавжди, разом із налаштуваннями.</string>
+    <string name="reset_done">Готово</string>
+</resources>

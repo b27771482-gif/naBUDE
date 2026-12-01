@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">naBUDE</string>
+
+    <string name="nav_home">Home</string>
+    <string name="nav_tools">Tools</string>
+    <string name="nav_presets">Presets</string>
+    <string name="nav_device">Device</string>
+    <string name="nav_settings">Settings</string>
+
+    <string name="greeting_morning">Good morning</string>
+    <string name="greeting_day">Good afternoon</string>
+    <string name="greeting_evening">Good evening</string>
+    <string name="greeting_night">Good night</string>
+    <string name="home_subtitle">Your PUBG Mobile toolkit</string>
+    <string name="version_fmt">Version %1$s</string>
+    <string name="open_settings">Open settings</string>
+
+    <string name="card_device">Device</string>
+    <string name="lbl_model">Model</string>
+    <string name="lbl_android">Android</string>
+    <string name="lbl_ram">RAM</string>
+    <string name="lbl_display">Display</string>
+
+    <string name="quick_actions">Quick actions</string>
+    <string name="recent_profiles">Recent profiles</string>
+    <string name="overview">Overview</string>
+    <string name="stat_profiles">Profiles</string>
+    <string name="stat_presets">Presets</string>
+    <string name="stat_last_activity">Last activity</string>
+    <string name="no_activity">No activity yet</string>
+    <string name="empty_profiles_title">No profiles yet</string>
+    <string name="empty_profiles_text">Game profiles will appear here once the Game Profiles tool is added in a later stage.</string>
+
+    <string name="tool_sensitivity">Sensitivity</string>
+    <string name="tool_hud">HUD Manager</string>
+    <string name="tool_graphics">Graphics</string>
+    <string name="tool_game_profiles">Game Profiles</string>
+    <string name="tool_presets">Presets</string>
+    <string name="soon">Soon</string>
+    <string name="tools_title">Tools</string>
+    <string name="tools_hint">These tools are built stage by stage. Presets and Device info are already available in the bottom bar.</string>
+
+    <string name="presets_title">Presets</string>
+    <string name="search_presets">Search presets</string>
+    <string name="new_preset">New preset</string>
+    <string name="filter_all">All</string>
+    <string name="preset_name">Name</string>
+    <string name="preset_description">Description</string>
+    <string name="preset_category">Category</string>
+    <string name="category_sensitivity">Sensitivity</string>
+    <string name="category_hud">HUD</string>
+    <string name="category_graphics">Graphics</string>
+    <string name="category_custom">Custom</string>
+    <string name="create">Create</string>
+    <string name="cancel">Cancel</string>
+    <string name="delete">Delete</string>
+    <string name="confirm">Confirm</string>
+    <string name="delete_preset_title">Delete preset?</string>
+    <string name="delete_preset_message">“%1$s” will be permanently deleted.</string>
+    <string name="preset_created">Preset created</string>
+    <string name="preset_deleted">Preset deleted</string>
+    <string name="empty_presets_title">No presets yet</string>
+    <string name="empty_presets_text">Create your first preset to keep your configurations in one place.</string>
+    <string name="no_results_title">Nothing found</string>
+    <string name="no_results_text">Try a different search or filter.</string>
+    <string name="edited_fmt">Edited %1$s</string>
+
+    <string name="device_title">Device</string>
+    <string name="refresh">Refresh</string>
+    <string name="unavailable">Unavailable</string>
+    <string name="sec_system">System</string>
+    <string name="sec_cpu">Processor</string>
+    <string name="sec_memory">Memory</string>
+    <string name="sec_display">Display</string>
+    <string name="sec_battery">Battery</string>
+    <string name="sec_storage">Storage</string>
+    <string name="sec_graphics">Graphics</string>
+    <string name="sec_sensors">Sensors</string>
+    <string name="lbl_manufacturer">Manufacturer</string>
+    <string name="lbl_device_name">Device</string>
+    <string name="lbl_android_version">Android version</string>
+    <string name="lbl_sdk">SDK version</string>
+    <string name="lbl_abis">Architectures</string>
+    <string name="lbl_hardware">Hardware</string>
+    <string name="lbl_soc">SoC</string>
+    <string name="lbl_cores">CPU cores</string>
+    <string name="lbl_ram_total">Total</string>
+    <string name="lbl_ram_available">Available</string>
+    <string name="lbl_resolution">Resolution</string>
+    <string name="lbl_density">Density</string>
+    <string name="lbl_refresh_rate">Current refresh rate</string>
+    <string name="lbl_refresh_modes">Supported refresh rates</string>
+    <string name="lbl_level">Level</string>
+    <string name="lbl_state">State</string>
+    <string name="lbl_temperature">Temperature</string>
+    <string name="battery_charging">Charging</string>
+    <string name="battery_not_charging">Not charging</string>
+    <string name="lbl_total">Total</string>
+    <string name="lbl_free">Free</string>
+    <string name="lbl_gles">OpenGL ES version</string>
+    <string name="gpu_note">GPU model is not exposed without a graphics context, so it is not shown.</string>
+    <string name="lbl_sensor_count">Sensors found</string>
+    <string name="lbl_sensor_list">Sensor list</string>
+
+    <string name="settings_title">Settings</string>
+    <string name="sec_appearance">Appearance</string>
+    <string name="theme_title">Theme</string>
+    <string name="theme_system">System</string>
+    <string name="theme_dark">Dark</string>
+    <string name="animations_title">Animations</string>
+    <string name="animations_desc">Screen transitions between sections</string>
+    <string name="sec_language">Language</string>
+    <string name="lang_uk">Українська</string>
+    <string name="lang_en">English</string>
+    <string name="sec_application">Application</string>
+    <string name="about_text">naBUDE is a local toolkit for managing PUBG Mobile configurations. It does not modify the game, does not require root and never asks for your game account.</string>
+    <string name="sec_reset">Reset</string>
+    <string name="reset_settings">Reset settings</string>
+    <string name="reset_settings_message">Theme, language and interface options will return to defaults. Your presets and profiles stay untouched.</string>
+    <string name="delete_user_data">Delete profiles and presets</string>
+    <string name="delete_user_data_message">All profiles and presets will be permanently deleted. Settings stay untouched.</string>
+    <string name="wipe_all">Erase all local data</string>
+    <string name="wipe_all_message">Everything stored by naBUDE on this device will be permanently deleted, including settings.</string>
+    <string name="reset_done">Done</string>
+</resources>
